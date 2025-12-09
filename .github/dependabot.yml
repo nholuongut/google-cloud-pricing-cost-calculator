@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "gomod"
+    directory: "/gcosts"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "gomod"
+    directory: "/build"
+    schedule:
+      interval: "weekly"

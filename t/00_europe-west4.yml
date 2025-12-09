@@ -1,0 +1,45 @@
+region: europe-west4
+
+traffic:
+  - name: traffic-world
+    world: 1025
+
+monitoring:
+  - name: stackdriver
+    data: 6000 # mebibyte!
+
+buckets:
+  - name: bucket-standard
+    class: standard
+    data: 50
+  - name: bucket-standard-multi
+    class: standard-multi
+    region: europe-multi
+    data: 50
+  - name: bucket-standard-dual
+    class: standard-dual
+    region: eur4
+    data: 50
+  - name: bucket-nearline
+    class: nearline
+    data: 500
+    retrieval: 300
+  - name: bucket-coldline
+    class: coldline
+    data: 500
+    retrieval: 300
+  - name: bucket-archiv
+    class: archiv
+    data: 500
+    retrieval: 300
+
+disks:
+  - name: disk-ssd
+    data: 1024
+    type: ssd
+  - name: disk-hdd
+    data: 2048
+    type: hdd
+  - name: disk-hyperdisk-extreme
+    type: hyperdisk-extreme
+    data: 1024

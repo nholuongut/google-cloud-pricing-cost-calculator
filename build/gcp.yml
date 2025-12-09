@@ -1,0 +1,1776 @@
+# Google Cloud Platform
+
+# https://cloud.google.com/storage/docs/locations#location-r
+region:
+  # Africa
+  africa-south1:
+    location: Johannesburg
+  # Asia Pacific
+  asia-east1:
+    location: Taiwan
+  asia-east2:
+    location: Hong Kong
+  asia-northeast1:
+    location: Tokyo
+  asia-northeast2:
+    location: Osaka
+  asia-northeast3:
+    location: Seoul
+  asia-south1:
+    location: Mumbai
+  asia-south2:
+    location: Delhi
+  asia-southeast1:
+    location: Singapore
+  asia-southeast2:
+    location: Jakarta
+  australia-southeast1:
+    location: Sydney
+  australia-southeast2:
+    location: Melbourne
+  # Europe
+  europe-central2:
+    location: Warsaw
+  europe-north1:
+    location: Finland
+  europe-north2:
+    location: Stockholm
+  europe-west1:
+    location: Belgium
+  europe-west2:
+    location: London
+  europe-west3:
+    location: Frankfurt
+  europe-west4:
+    location: Netherlands
+  europe-west6:
+    location: Zurich
+  europe-west8:
+    location: Milan
+  europe-west9:
+    location: Paris
+  europe-west10:
+    location: Berlin
+  europe-west12:
+    location: Turin
+  europe-southwest1:
+    location: Madrid
+  # Middle East
+  me-central1:
+    location: Doha
+  me-central2:
+    location: Dammam
+  me-west1:
+    location: Tel Aviv
+  # Americas
+  northamerica-northeast1:
+    location: Montréal
+  northamerica-northeast2:
+    location: Toronto
+  northamerica-south1:
+    location: Mexico
+  southamerica-east1:
+    location: São Paulo
+  # 2021-12-14: No compute services
+  southamerica-west1:
+    location: Santiago
+  us-central1:
+    location: Iowa
+  us-east1:
+    location: South Carolina
+  us-east4:
+    # SKUs with Northern Virginia and Virginia
+    location: Northern Virginia
+  us-east5:
+    location: Columbus
+  us-west1:
+    location: Oregon
+  us-west2:
+    location: Los Angeles
+  us-west3:
+    location: Salt Lake City
+  us-west4:
+    location: Las Vegas
+  us-south1:
+    location: Dallas
+
+# https://cloud.google.com/storage/docs/locations#location-dr
+dual-region:
+  asia1:
+    regions:
+      - asia-northeast1
+      - asia-northeast2
+  eur4:
+    regions:
+      - europe-north1
+      - europe-west4
+  nam4:
+    regions:
+      - us-central1
+      - us-east1
+
+# https://cloud.google.com/storage/docs/locations#location-mr
+multi-region:
+  asia-multi:
+    description: Data centers in Asia
+  europe-multi:
+    description: Data centers within member states of the European Union
+  us-multi:
+    description: Data centers in the United States
+
+
+# Storage
+storage:
+  # https://cloud.google.com/storage/docs/storage-classes#classes
+  bucket:
+    standard:
+    standard-dual:
+    standard-multi:
+    nearline:
+    nearline-dual:
+    nearline-multi:
+    coldline:
+    coldline-dual:
+    coldline-multi:
+    archiv:
+    archiv-dual:
+    archiv-multi:
+    dra:
+    dra-dual:
+    dra-multi:
+
+
+# Compute Engine
+compute:
+  # Persistent disks
+  # https://cloud.google.com/compute/docs/disks#pdspecs
+  storage:
+    # Zonal (one zone)
+    local:
+      type: pd-local
+    hdd:
+      type: pd-standard
+    ssd:
+      type: pd-ssd
+    balanced:
+      type: pd-balanced
+    extreme:
+      type: pd-extreme
+    # Hyperdisk
+    hyperdisk-extreme:
+      type: hyperdisk-extreme
+    # Regional (two zones in the same region)
+    hdd-replicated:
+      type: pd-standard
+    ssd-replicated:
+      type: pd-ssd
+    balanced-replicated:
+      type: pd-balanced
+    snapshot:
+      type: pd-snapshot
+    # Local SSD for C4, C4A, C4D
+    local-c4:
+      type: included-lssd-c4
+    local-c4a:
+      type: included-lssd-c4a
+    local-c4d:
+      type: included-lssd-c4d
+
+  # Virtual machine instances
+  # VM instance pricing : https://cloud.google.com/compute/vm-instance-pricing
+  instance:
+    # E2 shared-core
+    e2-micro:
+      # Fractional vCPU of 0.25
+      cpu: 0.25
+      ram: 1
+    e2-small:
+      # Fractional vCPU of 0.5
+      cpu: 0.5
+      ram: 2
+    e2-medium:
+      # Fractional vCPU of 1
+      cpu: 1
+      ram: 4
+    # E2 standard
+    e2-standard-2:
+      cpu: 2
+      ram: 8
+    e2-standard-4:
+      cpu: 4
+      ram: 16
+    e2-standard-8:
+      cpu: 8
+      ram: 32
+    e2-standard-16:
+      cpu: 16
+      ram: 64
+    e2-standard-32:
+      cpu: 32
+      ram: 128
+    # E2 high-memory
+    e2-highmem-2:
+      cpu: 2
+      ram: 16
+    e2-highmem-4:
+      cpu: 4
+      ram: 32
+    e2-highmem-8:
+      cpu: 8
+      ram: 64
+    e2-highmem-16:
+      cpu: 16
+      ram: 128
+    # E2 high-cpu
+    e2-highcpu-2:
+      cpu: 2
+      ram: 2
+    e2-highcpu-4:
+      cpu: 4
+      ram: 4
+    e2-highcpu-8:
+      cpu: 8
+      ram: 8
+    e2-highcpu-16:
+      cpu: 16
+      ram: 16
+    e2-highcpu-32:
+      cpu: 32
+      ram: 32
+
+    # N2:
+    # N2 standard
+    n2-standard-2:
+      cpu: 2
+      ram: 8
+    n2-standard-4:
+      cpu: 4
+      ram: 16
+    n2-standard-8:
+      cpu: 8
+      ram: 32
+    n2-standard-16:
+      cpu: 16
+      ram: 64
+    n2-standard-32:
+      cpu: 32
+      ram: 128
+    n2-standard-48:
+      cpu: 48
+      ram: 192
+    n2-standard-64:
+      cpu: 64
+      ram: 256
+    n2-standard-80:
+      cpu: 80
+      ram: 320
+    n2-standard-96:
+      cpu: 96
+      ram: 384
+    n2-standard-128:
+      cpu: 128
+      ram: 512
+    # N2 high-memory
+    n2-highmem-2:
+      cpu: 2
+      ram: 16
+    n2-highmem-4:
+      cpu: 4
+      ram: 32
+    n2-highmem-8:
+      cpu: 8
+      ram: 64
+    n2-highmem-16:
+      cpu: 16
+      ram: 128
+    n2-highmem-32:
+      cpu: 32
+      ram: 256
+    n2-highmem-48:
+      cpu: 48
+      ram: 384
+    n2-highmem-64:
+      cpu: 64
+      ram: 512
+    n2-highmem-80:
+      cpu: 80
+      ram: 640
+    n2-highmem-96:
+      cpu: 96
+      ram: 768
+    n2-highmem-128:
+      cpu: 128
+      ram: 864
+     # N2 high-cpu
+    n2-highcpu-2:
+      cpu: 2
+      ram: 2
+    n2-highcpu-4:
+      cpu: 4
+      ram: 4
+    n2-highcpu-8:
+      cpu: 8
+      ram: 8
+    n2-highcpu-16:
+      cpu: 16
+      ram: 16
+    n2-highcpu-32:
+      cpu: 32
+      ram: 32
+    n2-highcpu-48:
+      cpu: 48
+      ram: 48
+    n2-highcpu-64:
+      cpu: 64
+      ram: 64
+    n2-highcpu-80:
+      cpu: 80
+      ram: 80
+    n2-highcpu-96:
+      cpu: 96
+      ram: 96
+
+    # N2D:
+    # N2D standard
+    n2d-standard-2:
+      cpu: 2
+      ram: 8
+    n2d-standard-4:
+      cpu: 4
+      ram: 16
+    n2d-standard-8:
+      cpu: 8
+      ram: 32
+    n2d-standard-16:
+      cpu: 16
+      ram: 64
+    n2d-standard-32:
+      cpu: 32
+      ram: 128
+    n2d-standard-48:
+      cpu: 48
+      ram: 192
+    n2d-standard-64:
+      cpu: 64
+      ram: 256
+    n2d-standard-80:
+      cpu: 80
+      ram: 320
+    n2d-standard-96:
+      cpu: 96
+      ram: 384
+    n2d-standard-128:
+      cpu: 128
+      ram: 512
+    n2d-standard-224:
+      cpu: 224
+      ram: 896
+    # N2D high-mem
+    n2d-highmem-2:
+      cpu: 2
+      ram: 16
+    n2d-highmem-4:
+      cpu: 4
+      ram: 32
+    n2d-highmem-8:
+      cpu: 8
+      ram: 64
+    n2d-highmem-16:
+      cpu: 16
+      ram: 128
+    n2d-highmem-32:
+      cpu: 32
+      ram: 256
+    n2d-highmem-48:
+      cpu: 48
+      ram: 384
+    n2d-highmem-64:
+      cpu: 64
+      ram: 512
+    n2d-highmem-80:
+      cpu: 80
+      ram: 640
+    n2d-highmem-96:
+      cpu: 96
+      ram: 768
+    # N2D high-cpu
+    n2d-highcpu-2:
+      cpu: 2
+      ram: 2
+    n2d-highcpu-4:
+      cpu: 4
+      ram: 4
+    n2d-highcpu-8:
+      cpu: 8
+      ram: 8
+    n2d-highcpu-16:
+      cpu: 16
+      ram: 16
+    n2d-highcpu-32:
+      cpu: 32
+      ram: 32
+    n2d-highcpu-48:
+      cpu: 48
+      ram: 48
+    n2d-highcpu-64:
+      cpu: 64
+      ram: 64
+    n2d-highcpu-80:
+      cpu: 80
+      ram: 80
+    n2d-highcpu-96:
+      cpu: 96
+      ram: 96
+    n2d-highcpu-128:
+      cpu: 128
+      ram: 128
+    n2d-highcpu-224:
+      cpu: 224
+      ram: 224
+
+    # N4:
+    # N4 standard
+    n4-standard-2:
+      cpu: 2
+      ram: 8
+    n4-standard-4:
+      cpu: 4
+      ram: 16
+    n4-standard-8:
+      cpu: 8
+      ram: 32
+    n4-standard-16:
+      cpu: 16
+      ram: 64
+    n4-standard-32:
+      cpu: 32
+      ram: 128
+    n4-standard-48:
+      cpu: 48
+      ram: 192
+    n4-standard-64:
+      cpu: 64
+      ram: 256
+    n4-standard-80:
+      cpu: 80
+      ram: 320
+    # N4 high-memory
+    n4-highmem-2:
+      cpu: 2
+      ram: 16
+    n4-highmem-4:
+      cpu: 4
+      ram: 32
+    n4-highmem-8:
+      cpu: 8
+      ram: 64
+    n4-highmem-16:
+      cpu: 16
+      ram: 128
+    n4-highmem-32:
+      cpu: 32
+      ram: 256
+    n4-highmem-48:
+      cpu: 48
+      ram: 384
+    n4-highmem-64:
+      cpu: 64
+      ram: 512
+    n4-highmem-80:
+      cpu: 80
+      ram: 640
+     # N4 high-cpu
+    n4-highcpu-2:
+      cpu: 2
+      ram: 4
+    n4-highcpu-4:
+      cpu: 4
+      ram: 8
+    n4-highcpu-8:
+      cpu: 8
+      ram: 16
+    n4-highcpu-16:
+      cpu: 16
+      ram: 32
+    n4-highcpu-32:
+      cpu: 32
+      ram: 64
+    n4-highcpu-48:
+      cpu: 48
+      ram: 96
+    n4-highcpu-64:
+      cpu: 64
+      ram: 128
+    n4-highcpu-80:
+      cpu: 80
+      ram: 160
+
+    n4d-highcpu-16:
+      cpu: 16
+      ram: 32
+    n4d-highcpu-2:
+      cpu: 2
+      ram: 4
+    n4d-highcpu-32:
+      cpu: 32
+      ram: 64
+    n4d-highcpu-4:
+      cpu: 4
+      ram: 8
+    n4d-highcpu-48:
+      cpu: 48
+      ram: 96
+    n4d-highcpu-64:
+      cpu: 64
+      ram: 128
+    n4d-highcpu-8:
+      cpu: 8
+      ram: 16
+    n4d-highcpu-80:
+      cpu: 80
+      ram: 160
+    n4d-highcpu-96:
+      cpu: 96
+      ram: 192
+    n4d-highmem-16:
+      cpu: 16
+      ram: 128
+    n4d-highmem-2:
+      cpu: 2
+      ram: 16
+    n4d-highmem-32:
+      cpu: 32
+      ram: 256
+    n4d-highmem-4:
+      cpu: 4
+      ram: 32
+    n4d-highmem-48:
+      cpu: 48
+      ram: 384
+    n4d-highmem-64:
+      cpu: 64
+      ram: 512
+    n4d-highmem-8:
+      cpu: 8
+      ram: 64
+    n4d-highmem-80:
+      cpu: 80
+      ram: 640
+    n4d-highmem-96:
+      cpu: 96
+      ram: 768
+    n4d-standard-16:
+      cpu: 16
+      ram: 64
+    n4d-standard-2:
+      cpu: 2
+      ram: 8
+    n4d-standard-32:
+      cpu: 32
+      ram: 128
+    n4d-standard-4:
+      cpu: 4
+      ram: 16
+    n4d-standard-48:
+      cpu: 48
+      ram: 192
+    n4d-standard-64:
+      cpu: 64
+      ram: 256
+    n4d-standard-8:
+      cpu: 8
+      ram: 32
+    n4d-standard-80:
+      cpu: 80
+      ram: 320
+    n4d-standard-96:
+      cpu: 96
+      ram: 384
+
+    # T2D:
+    # T2D standard
+    t2d-standard-1:
+      cpu: 1
+      ram: 4
+    t2d-standard-2:
+      cpu: 2
+      ram: 8
+    t2d-standard-4:
+      cpu: 4
+      ram: 16
+    t2d-standard-8:
+      cpu: 8
+      ram: 32
+    t2d-standard-16:
+      cpu: 16
+      ram: 64
+    t2d-standard-32:
+      cpu: 32
+      ram: 128
+    t2d-standard-48:
+      cpu: 48
+      ram: 192
+    t2d-standard-60:
+      cpu: 60
+      ram: 240
+
+    # T2A:
+    # T2D standard
+    t2a-standard-1:
+      cpu: 1
+      ram: 4
+    t2a-standard-2:
+      cpu: 2
+      ram: 8
+    t2a-standard-4:
+      cpu: 4
+      ram: 16
+    t2a-standard-8:
+      cpu: 8
+      ram: 32
+    t2a-standard-16:
+      cpu: 16
+      ram: 64
+    t2a-standard-32:
+      cpu: 32
+      ram: 128
+    t2a-standard-48:
+      cpu: 48
+      ram: 192
+
+    # N1:
+    # N1 shared-core
+    f1-micro:
+      # Fractional vCPU of 0.2
+      cpu: 1
+      ram: 0.6
+    g1-small:
+      # Fractional vCPU of 0.5
+      cpu: 1
+      ram: 1.7
+    # N1 standard
+    n1-standard-1:
+      cpu: 1
+      ram: 3.75
+    n1-standard-2:
+      cpu: 2
+      ram: 7.50
+    n1-standard-4:
+      cpu: 4
+      ram: 15
+    n1-standard-8:
+      cpu: 8
+      ram: 30
+    n1-standard-16:
+      cpu: 16
+      ram: 60
+    n1-standard-32:
+      cpu: 32
+      ram: 120
+    n1-standard-64:
+      cpu: 64
+      ram: 240
+    n1-standard-96:
+      cpu: 96
+      ram: 360
+    # N1 high-memory
+    n1-highmem-2:
+      cpu: 2
+      ram: 13
+    n1-highmem-4:
+      cpu: 4
+      ram: 26
+    n1-highmem-8:
+      cpu: 8
+      ram: 52
+    n1-highmem-16:
+      cpu: 16
+      ram: 104
+    n1-highmem-32:
+      cpu: 32
+      ram: 208
+    n1-highmem-64:
+      cpu: 64
+      ram: 416
+    n1-highmem-96:
+      cpu: 96
+      ram: 624
+    # N1 high-cpu
+    n1-highcpu-2:
+      cpu: 2
+      ram: 1.8
+    n1-highcpu-4:
+      cpu: 4
+      ram: 3.6
+    n1-highcpu-8:
+      cpu: 8
+      ram: 7.2
+    n1-highcpu-16:
+      cpu: 16
+      ram: 14.4
+    n1-highcpu-32:
+      cpu: 32
+      ram: 28.8
+    n1-highcpu-64:
+      cpu: 64
+      ram: 57.6
+    n1-highcpu-96:
+      cpu: 96
+      ram: 86.4
+
+    # Custom:
+    # » It costs slightly more to use a custom VM than an equivalent predefined VM
+    # » More help: https://cloud.google.com/compute/docs/general-purpose-machines#custom_machine_types
+    # Add your custom VMs here
+    custom-1-7680-ext:
+      type: n1-custom
+      cpu: 1
+      ram: 7.5
+    custom-2-10240-ext:
+      type: n1-custom
+      cpu: 2
+      ram: 10
+    custom-4-30720-ext:
+      type: n1-custom
+      cpu: 4
+      ram: 30
+    
+    # C2:
+    # C2 standard
+    c2-standard-4:
+      cpu: 4
+      ram: 16
+    c2-standard-8:
+      cpu: 8
+      ram: 32
+    c2-standard-16:
+      cpu: 16
+      ram: 64
+    c2-standard-30:
+      cpu: 30
+      ram: 120
+    c2-standard-60:
+      cpu: 60
+      ram: 240
+
+    # C2D:
+    # C2D highcpu
+    c2d-highcpu-112:
+      cpu: 112
+      ram: 224
+    c2d-highcpu-16:
+      cpu: 16
+      ram: 32
+    c2d-highcpu-2:
+      cpu: 2
+      ram: 4
+    c2d-highcpu-32:
+      cpu: 32
+      ram: 64
+    c2d-highcpu-4:
+      cpu: 4
+      ram: 8
+    c2d-highcpu-56:
+      cpu: 56
+      ram: 112
+    c2d-highcpu-8:
+      cpu: 8
+      ram: 16
+    c2d-highmem-112:
+      cpu: 112
+      ram: 896
+    c2d-highmem-16:
+      cpu: 16
+      ram: 128
+    c2d-highmem-2:
+      cpu: 2
+      ram: 16
+    c2d-highmem-32:
+      cpu: 32
+      ram: 256
+    c2d-highmem-4:
+      cpu: 4
+      ram: 32
+    c2d-highmem-56:
+      cpu: 56
+      ram: 448
+    c2d-highmem-8:
+      cpu: 8
+      ram: 64
+    c2d-standard-112:
+      cpu: 112
+      ram: 448
+    c2d-standard-16:
+      cpu: 16
+      ram: 64
+    c2d-standard-2:
+      cpu: 2
+      ram: 8
+    c2d-standard-32:
+      cpu: 32
+      ram: 128
+    c2d-standard-4:
+      cpu: 4
+      ram: 16
+    c2d-standard-56:
+      cpu: 56
+      ram: 224
+    c2d-standard-8:
+      cpu: 8
+      ram: 32
+
+    # C3:
+    c3-standard-4:
+      cpu: 4
+      ram: 16
+    c3-standard-4-lssd:
+      cpu: 4
+      ram: 16
+    c3-standard-8:
+      cpu: 8
+      ram: 32
+    c3-standard-8-lssd:
+      cpu: 8
+      ram: 32
+    c3-standard-22:
+      cpu: 22
+      ram: 88
+    c3-standard-22-lssd:
+      cpu: 22
+      ram: 88
+    c3-standard-44:
+      cpu: 44
+      ram: 176
+    c3-standard-44-lssd:
+      cpu: 44
+      ram: 176
+    c3-standard-88:
+      cpu: 88
+      ram: 352
+    c3-standard-88-lssd:
+      cpu: 88
+      ram: 352
+    c3-standard-176:
+      cpu: 176
+      ram: 704
+    c3-standard-176-lssd:
+      cpu: 176
+      ram: 704
+    c3-standard-192-metal:
+      cpu: 192
+      ram: 768
+    c3-highmem-4:
+      cpu: 4
+      ram: 32
+    c3-highmem-8:
+      cpu: 8
+      ram: 64
+    c3-highmem-22:
+      cpu: 22
+      ram: 176
+    c3-highmem-44:
+      cpu: 44
+      ram: 352
+    c3-highmem-88:
+      cpu: 88
+      ram: 704
+    c3-highmem-176:
+      cpu: 176
+      ram: 1408
+    c3-highmem-192-metal:
+      cpu: 192
+      ram: 1536
+    c3-highcpu-4:
+      cpu: 4
+      ram: 8
+    c3-highcpu-8:
+      cpu: 8
+      ram: 16
+    c3-highcpu-22:
+      cpu: 22
+      ram: 44
+    c3-highcpu-44:
+      cpu: 44
+      ram: 88
+    c3-highcpu-88:
+      cpu: 88
+      ram: 176
+    c3-highcpu-176:
+      cpu: 176
+      ram: 352
+    c3-highcpu-192-metal:
+      cpu: 192
+      ram: 512
+
+    # C3D
+    c3d-standard-16-lssd:
+      cpu: 16
+      ram: 64
+    c3d-standard-16:
+      cpu: 16
+      ram: 64
+    c3d-standard-180-lssd:
+      cpu: 180
+      ram: 720
+    c3d-standard-180:
+      cpu: 180
+      ram: 720
+    c3d-standard-30-lssd:
+      cpu: 30
+      ram: 120
+    c3d-standard-30:
+      cpu: 30
+      ram: 120
+    c3d-standard-360-lssd:
+      cpu: 360
+      ram: 1440
+    c3d-standard-360:
+      cpu: 360
+      ram: 1440
+    c3d-standard-4:
+      cpu: 4
+      ram: 16
+    c3d-standard-60-lssd:
+      cpu: 60
+      ram: 240
+    c3d-standard-60:
+      cpu: 60
+      ram: 240
+    c3d-standard-8-lssd:
+      cpu: 8
+      ram: 32
+    c3d-standard-8:
+      cpu: 8
+      ram: 32
+    c3d-standard-90-lssd:
+      cpu: 90
+      ram: 360
+    c3d-standard-90:
+      cpu: 90
+      ram: 360
+    c3d-highcpu-16:
+      cpu: 16
+      ram: 32
+    c3d-highcpu-180:
+      cpu: 180
+      ram: 354
+    c3d-highcpu-30:
+      cpu: 30
+      ram: 59
+    c3d-highcpu-360:
+      cpu: 360
+      ram: 708
+    c3d-highcpu-4:
+      cpu: 4
+      ram: 8
+    c3d-highcpu-60:
+      cpu: 60
+      ram: 118
+    c3d-highcpu-8:
+      cpu: 8
+      ram: 16
+    c3d-highcpu-90:
+      cpu: 90
+      ram: 177
+    c3d-highmem-16:
+      cpu: 16
+      ram: 128
+    c3d-highmem-16-lssd:
+      cpu: 16
+      ram: 128
+    c3d-highmem-180:
+      cpu: 180
+      ram: 1440
+    c3d-highmem-180-lssd:
+      cpu: 180
+      ram: 1440
+    c3d-highmem-30:
+      cpu: 30
+      ram: 240
+    c3d-highmem-30-lssd:
+      cpu: 30
+      ram: 240
+    c3d-highmem-360:
+      cpu: 360
+      ram: 2880
+    c3d-highmem-360-lssd:
+      cpu: 360
+      ram: 2880
+    c3d-highmem-4:
+      cpu: 4
+      ram: 32
+    c3d-highmem-60:
+      cpu: 60
+      ram: 480
+    c3d-highmem-60-lssd:
+      cpu: 60
+      ram: 480
+    c3d-highmem-8:
+      cpu: 8
+      ram: 64
+    c3d-highmem-8-lssd:
+      cpu: 8
+      ram: 64
+    c3d-highmem-90:
+      cpu: 90
+      ram: 720
+    c3d-highmem-90-lssd:
+      cpu: 90
+      ram: 720
+
+    # C4:
+    c4-highcpu-144:
+      cpu: 144
+      ram: 288.00
+    c4-highcpu-16:
+      cpu: 16
+      ram: 32
+    c4-highcpu-192:
+      cpu: 192
+      ram: 384
+    c4-highcpu-2:
+      cpu: 2
+      ram: 4
+    c4-highcpu-24:
+      cpu: 24
+      ram: 48
+    c4-highcpu-288:
+      cpu: 288
+      ram: 576.00
+    c4-highcpu-288-metal:
+      cpu: 288
+      ram: 576.00
+    c4-highcpu-32:
+      cpu: 32
+      ram: 64
+    c4-highcpu-4:
+      cpu: 4
+      ram: 8
+    c4-highcpu-48:
+      cpu: 48
+      ram: 96
+    c4-highcpu-8:
+      cpu: 8
+      ram: 16
+    c4-highcpu-96:
+      cpu: 96
+      ram: 192
+    c4-highmem-144:
+      cpu: 144
+      ram: 1116.00
+    c4-highmem-144-lssd:
+      cpu: 144
+      ram: 1116.00
+      local-ssd: 9000
+    c4-highmem-16:
+      cpu: 16
+      ram: 124
+    c4-highmem-16-lssd:
+      cpu: 16
+      ram: 124.00
+      local-ssd: 750
+    c4-highmem-192:
+      cpu: 192
+      ram: 1488
+    c4-highmem-192-lssd:
+      cpu: 192
+      ram: 1488
+      local-ssd: 12000
+    c4-highmem-2:
+      cpu: 2
+      ram: 15
+    c4-highmem-24:
+      cpu: 24
+      ram: 186
+    c4-highmem-24-lssd:
+      cpu: 24
+      ram: 186
+      local-ssd: 1500
+    c4-highmem-288:
+      cpu: 288
+      ram: 2232.00
+    c4-highmem-288-lssd:
+      cpu: 288
+      ram: 2232.00
+      local-ssd: 18000
+    c4-highmem-288-lssd-metal:
+      cpu: 288
+      ram: 2232.00
+      local-ssd: 18000
+    c4-highmem-288-metal:
+      cpu: 288
+      ram: 2232.00
+    c4-highmem-32:
+      cpu: 32
+      ram: 248
+    c4-highmem-32-lssd:
+      cpu: 32
+      ram: 248.00
+      local-ssd: 1875
+    c4-highmem-4:
+      cpu: 4
+      ram: 31
+    c4-highmem-4-lssd:
+      cpu: 4
+      ram: 31.00
+      local-ssd: 375
+    c4-highmem-48:
+      cpu: 48
+      ram: 372
+    c4-highmem-48-lssd:
+      cpu: 48
+      ram: 372.00
+      local-ssd: 3000
+    c4-highmem-8:
+      cpu: 8
+      ram: 62
+    c4-highmem-8-lssd:
+      cpu: 8
+      ram: 62.00
+      local-ssd: 375
+    c4-highmem-96:
+      cpu: 96
+      ram: 744
+    c4-highmem-96-lssd:
+      cpu: 96
+      ram: 744.00
+      local-ssd: 6000
+    c4-standard-144:
+      cpu: 144
+      ram: 540.00
+    c4-standard-144-lssd:
+      cpu: 144
+      ram: 540.00
+      local-ssd: 9000
+    c4-standard-16:
+      cpu: 16
+      ram: 60
+    c4-standard-16-lssd:
+      cpu: 16
+      ram: 60.00
+      local-ssd: 750
+    c4-standard-192:
+      cpu: 192
+      ram: 720
+    c4-standard-192-lssd:
+      cpu: 192
+      ram: 720.00
+      local-ssd: 12000
+    c4-standard-2:
+      cpu: 2
+      ram: 7
+    c4-standard-24:
+      cpu: 24
+      ram: 90
+    c4-standard-24-lssd:
+      cpu: 24
+      ram: 90
+      local-ssd: 1500
+    c4-standard-288:
+      cpu: 288
+      ram: 1080.00
+    c4-standard-288-lssd:
+      cpu: 288
+      ram: 1080.00
+      local-ssd: 18000
+    c4-standard-288-lssd-metal:
+      cpu: 288
+      ram: 1080.00
+      local-ssd: 18000
+    c4-standard-288-metal:
+      cpu: 288
+      ram: 1080.00
+    c4-standard-32:
+      cpu: 32
+      ram: 120
+    c4-standard-32-lssd:
+      cpu: 32
+      ram: 120.00
+      local-ssd: 1875
+    c4-standard-4:
+      cpu: 4
+      ram: 15
+    c4-standard-4-lssd:
+      cpu: 4
+      ram: 15.00
+      local-ssd: 375
+    c4-standard-48:
+      cpu: 48
+      ram: 180
+    c4-standard-48-lssd:
+      cpu: 48
+      ram: 180.00
+      local-ssd: 3000
+    c4-standard-8:
+      cpu: 8
+      ram: 30
+    c4-standard-8-lssd:
+      cpu: 8
+      ram: 30.00
+      local-ssd: 375
+    c4-standard-96:
+      cpu: 96
+      ram: 360
+    c4-standard-96-lssd:
+      cpu: 96
+      ram: 360.00
+      local-ssd: 6000
+
+    # C4A (Google Axion Processor)
+    c4a-standard-1:
+      cpu: 1
+      ram: 4
+    c4a-standard-2:
+      cpu: 2
+      ram: 8
+    c4a-standard-4:
+      cpu: 4
+      ram: 16
+    c4a-standard-8:
+      cpu: 8
+      ram: 32
+    c4a-standard-16:
+      cpu: 16
+      ram: 64.00
+    c4a-standard-32:
+      cpu: 32
+      ram: 128
+    c4a-standard-48:
+      cpu: 48
+      ram: 192
+    c4a-standard-64:
+      cpu: 64
+      ram: 256
+    c4a-standard-72:
+      cpu: 72
+      ram: 288
+
+    c4a-highcpu-1:
+      cpu: 1
+      ram: 2
+    c4a-highcpu-2:
+      cpu: 2
+      ram: 4
+    c4a-highcpu-4:
+      cpu: 4
+      ram: 8
+    c4a-highcpu-8:
+      cpu: 8
+      ram: 16
+    c4a-highcpu-16:
+      cpu: 16
+      ram: 32
+    c4a-highcpu-32:
+      cpu: 32
+      ram: 64
+    c4a-highcpu-48:
+      cpu: 48
+      ram: 96
+    c4a-highcpu-64:
+      cpu: 64
+      ram: 128
+    c4a-highcpu-72:
+      cpu: 72
+      ram: 144
+
+    c4a-highmem-1:
+      cpu: 1
+      ram: 8
+    c4a-highmem-2:
+      cpu: 2
+      ram: 16
+    c4a-highmem-4:
+      cpu: 4
+      ram: 32
+    c4a-highmem-8:
+      cpu: 8
+      ram: 64
+    c4a-highmem-16:
+      cpu: 16
+      ram: 128
+    c4a-highmem-32:
+      cpu: 32
+      ram: 256
+    c4a-highmem-48:
+      cpu: 48
+      ram: 384
+    c4a-highmem-64:
+      cpu: 64
+      ram: 512
+    c4a-highmem-72:
+      cpu: 72
+      ram: 576
+
+    c4a-standard-4-lssd:
+      cpu: 4
+      ram: 16
+      local-ssd: 375
+    c4a-standard-8-lssd:
+      cpu: 8
+      ram: 32
+      local-ssd: 750
+    c4a-standard-16-lssd:
+      cpu: 16
+      ram: 64.00
+      local-ssd: 1500
+    c4a-standard-32-lssd:
+      cpu: 32
+      ram: 128
+      local-ssd: 2250
+    c4a-standard-48-lssd:
+      cpu: 48
+      ram: 192
+      local-ssd: 3750
+    c4a-standard-64-lssd:
+      cpu: 64
+      ram: 256
+      local-ssd: 5250
+    c4a-standard-72-lssd:
+      cpu: 72
+      ram: 288
+      local-ssd: 6000
+
+    c4a-highmem-4-lssd:
+      cpu: 4
+      ram: 32
+      local-ssd: 375
+    c4a-highmem-8-lssd:
+      cpu: 8
+      ram: 64
+      local-ssd: 750
+    c4a-highmem-16-lssd:
+      cpu: 16
+      ram: 128
+      local-ssd: 1500
+    c4a-highmem-32-lssd:
+      cpu: 32
+      ram: 256
+      local-ssd: 2250
+    c4a-highmem-48-lssd:
+      cpu: 48
+      ram: 384
+      local-ssd: 3750
+    c4a-highmem-64-lssd:
+      cpu: 64
+      ram: 512
+      local-ssd: 5250
+    c4a-highmem-72-lssd:
+      cpu: 72
+      ram: 576
+      local-ssd: 6000
+
+    # C4D:
+    c4d-highcpu-16:
+      cpu: 16
+      ram: 30
+    c4d-highcpu-192:
+      cpu: 192
+      ram: 360
+    c4d-highcpu-2:
+      cpu: 2
+      ram: 3
+    c4d-highcpu-32:
+      cpu: 32
+      ram: 60
+    c4d-highcpu-384:
+      cpu: 384
+      ram: 720
+    c4d-highcpu-48:
+      cpu: 48
+      ram: 90
+    c4d-highcpu-4:
+      cpu: 4
+      ram: 7
+    c4d-highcpu-64:
+      cpu: 64
+      ram: 120
+    c4d-highcpu-8:
+      cpu: 8
+      ram: 15
+    c4d-highcpu-96:
+      cpu: 96
+      ram: 180
+    c4d-highmem-16:
+      cpu: 16
+      ram: 126
+    c4d-highmem-192:
+      cpu: 192
+      ram: 1512
+    c4d-highmem-2:
+      cpu: 2
+      ram: 15
+    c4d-highmem-32:
+      cpu: 32
+      ram: 252
+    c4d-highmem-384:
+      cpu: 384
+      ram: 3024
+    c4d-highmem-48:
+      cpu: 48
+      ram: 378
+    c4d-highmem-4:
+      cpu: 4
+      ram: 31
+    c4d-highmem-64:
+      cpu: 64
+      ram: 504
+    c4d-highmem-8:
+      cpu: 8
+      ram: 63
+    c4d-highmem-96:
+      cpu: 96
+      ram: 756
+    c4d-standard-16:
+      cpu: 16
+      ram: 62
+    c4d-standard-192:
+      cpu: 192
+      ram: 744
+    c4d-standard-2:
+      cpu: 2
+      ram: 7
+    c4d-standard-32:
+      cpu: 32
+      ram: 124
+    c4d-standard-384:
+      cpu: 384
+      ram: 1488
+    c4d-standard-48:
+      cpu: 48
+      ram: 186
+    c4d-standard-4:
+      cpu: 4
+      ram: 15
+    c4d-standard-64:
+      cpu: 64
+      ram: 248
+    c4d-standard-8:
+      cpu: 8
+      ram: 31
+    c4d-standard-96:
+      cpu: 96
+      ram: 372
+
+    c4d-standard-16-lssd:
+      cpu: 16
+      ram: 62
+      local-ssd: 375
+    c4d-standard-192-lssd:
+      cpu: 192
+      ram: 744
+      local-ssd: 6000
+    c4d-standard-32-lssd:
+      cpu: 32
+      ram: 124
+      local-ssd: 750
+    c4d-standard-384-lssd:
+      cpu: 384
+      ram: 1488
+      local-ssd: 12000
+    c4d-standard-48-lssd:
+      cpu: 48
+      ram: 186
+      local-ssd: 1500
+    c4d-standard-64-lssd:
+      cpu: 64
+      ram: 248
+      local-ssd: 2250
+    c4d-standard-8-lssd:
+      cpu: 8
+      ram: 31
+      local-ssd: 375
+    c4d-standard-96-lssd:
+      cpu: 96
+      ram: 372
+      local-ssd: 3000
+    c4d-highmem-16-lssd:
+      cpu: 16
+      ram: 126
+      local-ssd: 3000
+    c4d-highmem-192-lssd:
+      cpu: 192
+      ram: 1512
+      local-ssd: 6000
+    c4d-highmem-32-lssd:
+      cpu: 32
+      ram: 252
+      local-ssd: 750
+    c4d-highmem-384-lssd:
+      cpu: 384
+      ram: 3024
+      local-ssd: 12000
+    c4d-highmem-48-lssd:
+      cpu: 48
+      ram: 378
+      local-ssd: 1500
+    c4d-highmem-64-lssd:
+      cpu: 64
+      ram: 504
+      local-ssd: 2250
+    c4d-highmem-8-lssd:
+      cpu: 8
+      ram: 63
+      local-ssd: 2250
+    c4d-highmem-96-lssd:
+      cpu: 96
+      ram: 756
+      local-ssd: 3000
+
+    c4d-highcpu-384-metal:
+      cpu: 384
+      ram: 768
+    c4d-highmem-384-metal:
+      cpu: 384
+      ram: 3072
+    c4d-standard-384-metal:
+      cpu: 384
+      ram: 1536
+
+    # M1:
+    m1-ultramem-40:
+      cpu: 40
+      ram: 961
+    m1-ultramem-80:
+      cpu: 80
+      ram: 1922
+    m1-ultramem-160:
+      cpu: 160
+      ram: 3844
+    m1-megamem-96:
+      cpu: 96
+      ram: 1433.6
+
+    # M2:
+    m2-ultramem-208:
+      cpu: 208
+      ram: 5888
+    m2-megamem-416:
+      cpu: 416
+      ram: 5888
+    m2-hypermem-416:
+      cpu: 416
+      ram: 8832
+    m2-ultramem-416:
+      cpu: 416
+      ram: 11776
+
+    # M3:
+    m3-ultramem-32:
+      cpu: 32
+      ram: 976
+    m3-ultramem-64:
+      cpu: 64
+      ram: 1952
+    m3-ultramem-128:
+      cpu: 128
+      ram: 3904
+    m3-megamem-64:
+      cpu: 64
+      ram: 976
+    m3-megamem-128:
+      cpu: 128
+      ram: 1952
+
+    # M4
+    m4-ultramem-56:
+      cpu: 56
+      ram: 1488
+    m4-ultramem-112:
+      cpu: 112
+      ram: 2976
+    m4-ultramem-224:
+      cpu: 224
+      ram: 5952
+    m4-megamem-28:
+      cpu: 28
+      ram: 372
+    m4-megamem-56:
+      cpu: 56
+      ram: 744
+    m4-megamem-112:
+      cpu: 112
+      ram: 1488
+    m4-megamem-224:
+      cpu: 224
+      ram: 2976
+    m4-hypermem-16:
+      cpu: 16
+      ram: 248
+    m4-hypermem-32:
+      cpu: 32
+      ram: 496
+    m4-hypermem-64:
+      cpu: 64
+      ram: 992
+
+    # A2:
+    a2-highgpu-1g:
+      cpu: 12
+      ram: 85
+      a100: 1
+    a2-highgpu-2g:
+      cpu: 24
+      ram: 170
+      a100: 2
+    a2-highgpu-4g:
+      cpu: 48
+      ram: 340
+      a100: 4
+    a2-highgpu-8g:
+      cpu: 96
+      ram: 680
+      a100: 8
+    a2-megagpu-16g:
+      cpu: 96
+      ram: 1360
+      a100: 16
+    # Machine types with fixed number of A100 80GB HBM2e GPUs
+    # Cost for the GPUs, vCPU, memory, _and_ local SSD
+    a2-ultragpu-1g:
+      cpu: 12
+      ram: 170
+      a100-80gb: 1
+      # Local SSD is automatically attached to VMs
+      local-ssd: 375
+    a2-ultragpu-2g:
+      cpu: 24
+      ram: 340
+      a100-80gb: 2
+      # Local SSD is automatically attached to VMs
+      local-ssd: 750
+    a2-ultragpu-4g:
+      cpu: 48
+      ram: 680
+      a100-80gb: 4
+      # Local SSD is automatically attached to VMs
+      local-ssd: 1500
+    a2-ultragpu-8g:
+      cpu: 96
+      ram: 1360
+      a100-80gb: 8
+      # Local SSD is automatically attached to VMs
+      local-ssd: 3000
+
+    # A3:
+    a3-highgpu-1g:
+      cpu: 26
+      ram: 234
+      h100-80gb: 1
+      # 750 GB of Local SSD is automatically added to VMs created by using the A3 machine type.
+      local-ssd: 750
+    a3-highgpu-2g:
+      cpu: 52
+      ram: 468
+      h100-80gb: 2
+      # 1,5 TB of Local SSD is automatically added to VMs created by using the A3 machine type.
+      local-ssd: 1500
+    a3-highgpu-4g:
+      cpu: 104
+      ram: 936
+      h100-80gb: 4
+      # 3 TB of Local SSD is automatically added to VMs created by using the A3 machine type.
+      local-ssd: 3000
+    a3-highgpu-8g:
+      cpu: 208
+      ram: 1872
+      h100-80gb: 8
+      # 6 TB of Local SSD is automatically added to VMs created by using the A3 machine type.
+      local-ssd: 6000
+    a3-megagpu-8g:
+      cpu: 208
+      ram: 1872
+      h100-80gb-mega: 8
+      # 6 TB of Local SSD is automatically added to VMs created by using the A3 machine type.
+      local-ssd: 6000
+
+    # G2:
+    g2-standard-4:
+      cpu: 4
+      ram: 16
+      l4: 1
+    g2-standard-8:
+      cpu: 8
+      ram: 32
+      l4: 1
+    g2-standard-12:
+      cpu: 12
+      ram: 48
+      l4: 1
+    g2-standard-16:
+      cpu: 16
+      ram: 64
+      l4: 1
+    g2-standard-24:
+      cpu: 24
+      ram: 96
+      l4: 2
+    g2-standard-32:
+      cpu: 32
+      ram: 128
+      l4: 1
+    g2-standard-48:
+      cpu: 48
+      ram: 192
+      l4: 4
+    g2-standard-96:
+      cpu: 96
+      ram: 384
+      l4: 8
+
+    # H3:
+    h3-standard-88:
+      cpu: 88
+      ram: 352
+
+    # Z3:
+    # Starting in June 2025, the Z3 machine types will have new names.
+    # The allocated resources will remain the same.
+    z3-highmem-14-standardlssd:
+      cpu: 14
+      ram: 112
+      local-ssd: 3000
+    z3-highmem-16-highlssd:
+      cpu: 16
+      ram: 128
+      local-ssd: 6000
+    z3-highmem-22-highlssd:
+      cpu: 22
+      ram: 176
+      local-ssd: 9000
+    z3-highmem-22-standardlssd:
+      cpu: 22
+      ram: 176
+      local-ssd: 6000
+    z3-highmem-32-highlssd:
+      cpu: 32
+      ram: 256
+      local-ssd: 12000
+    z3-highmem-44-highlssd:
+      cpu: 44
+      ram: 352
+      local-ssd: 18000
+    z3-highmem-44-standardlssd:
+      cpu: 44
+      ram: 352
+      local-ssd: 9000
+    z3-highmem-8-highlssd:
+      cpu: 8
+      ram: 64
+      local-ssd: 3000
+    z3-highmem-88-standardlssd:
+      cpu: 88
+      ram: 704.00
+      local-ssd: 18000
+    z3-highmem-88-highlssd:
+      cpu: 88
+      ram: 704
+      local-ssd: 36000
+    z3-highmem-176-standardlssd:
+      cpu: 176
+      ram: 1408
+      local-ssd: 36000
+
+    z3-highmem-192-highlssd-metal:
+      cpu: 192
+      ram: 1536
+      local-ssd: 72000
